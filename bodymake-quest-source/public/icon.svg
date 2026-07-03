@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="8週間ボディメイククエスト">
+  <rect width="512" height="512" rx="96" fill="#101820"/>
+  <circle cx="376" cy="136" r="72" fill="#ffd166"/>
+  <path d="M109 358c35-89 83-134 145-134 62 0 110 45 145 134" fill="none" stroke="#e8f5ed" stroke-width="34" stroke-linecap="round"/>
+  <path d="M154 300l42 42 92-108" fill="none" stroke="#2f8f83" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="376" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#101820">8</text>
+</svg>

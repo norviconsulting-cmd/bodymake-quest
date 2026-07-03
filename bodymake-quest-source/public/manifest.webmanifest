@@ -1,0 +1,19 @@
+{
+  "name": "8週間ボディメイククエスト",
+  "short_name": "8週間クエスト",
+  "description": "8週間のダイエット習慣をゲーム感覚で続けるためのボディメイク管理アプリ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1e8",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
